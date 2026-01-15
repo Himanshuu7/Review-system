@@ -1,0 +1,12 @@
+.stars {
+  color: #f5c518; /* gold color like IMDb */
+  font-size: 1.1rem;
+}
+
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
